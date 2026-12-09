@@ -191,7 +191,7 @@ const experiences: Experience[] = [
     role: 'IoT & Connected Objects lecturer',
     period: 'Occasional',
     summary: 'Engineering school lectures on IoT and LPWAN networks.',
-    context: 'Passing on field experience to engineering students.',
+    context: 'Passing on hands-on IoT experience to engineering students.',
     responsibilities: ['LPWAN networks (LoRa, Sigfox) lectures', 'Hands-on sensor deployment workshops'],
     clients: ['Engineering students'],
     technical: ['LoRa', 'Sigfox', 'Sensors'],
@@ -321,7 +321,7 @@ const caseStudies: CaseStudy[] = [
       'Qualify early and only answer tenders the offer can win; reuse structured content across responses.',
     technical:
       'Led to BidSight: automatic tender detection, relevance scoring and AI-assisted response writing.',
-    results: ['BidSight product built from this field experience'],
+    results: ['BidSight product built from this tender experience'],
     learnings: 'Saying no to the wrong tender is the first productivity gain.',
   },
   {
@@ -477,7 +477,7 @@ export const profileEN: LocalizedDataset = {
     points: [
       {
         title: 'Local presence',
-        text: 'Based in the Lausanne region, in the field with customers across Vaud, Geneva and the rest of French-speaking Switzerland.',
+        text: 'Based in the Lausanne region, running long sales cycles with customers across Vaud, Geneva and the rest of French-speaking Switzerland.',
       },
       {
         title: 'Swiss B2B culture',

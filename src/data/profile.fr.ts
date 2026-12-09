@@ -186,7 +186,7 @@ const experiences: Experience[] = [
     role: 'Vacataire IoT & objets connectés',
     period: 'Ponctuel',
     summary: "Interventions en école d'ingénieurs sur l'IoT et les réseaux LPWAN.",
-    context: "Transmettre l'expérience terrain à de futurs ingénieurs.",
+    context: "Transmettre une expérience concrète de l'IoT à de futurs ingénieurs.",
     responsibilities: ['Cours sur les réseaux LPWAN (LoRa, Sigfox)', 'Ateliers pratiques de déploiement de capteurs'],
     clients: ["Élèves ingénieurs"],
     technical: ['LoRa', 'Sigfox', 'Capteurs'],
@@ -311,7 +311,7 @@ const caseStudies: CaseStudy[] = [
       'Qualifier tôt et ne répondre qu’aux appels d’offres gagnables ; réutiliser un contenu structuré d’une réponse à l’autre.',
     technical:
       'A donné naissance à BidSight : détection automatique, scoring de pertinence et rédaction assistée par IA.',
-    results: ['Produit BidSight construit à partir de cette expérience terrain'],
+    results: ['Produit BidSight construit à partir de cette expérience des appels d'offres'],
     learnings: 'Renoncer au mauvais appel d’offres est le premier gain de productivité.',
   },
   {
@@ -466,7 +466,7 @@ export const profileFR: LocalizedDataset = {
     points: [
       {
         title: 'Présence locale',
-        text: 'Basé dans la région lausannoise, sur le terrain avec des clients dans le canton de Vaud, à Genève et dans le reste de la Suisse romande.',
+        text: 'Basé dans la région lausannoise, je mène des cycles de vente longs avec des clients du canton de Vaud, de Genève et du reste de la Suisse romande.',
       },
       {
         title: 'Culture B2B suisse',
