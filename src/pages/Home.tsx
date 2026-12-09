@@ -31,6 +31,7 @@ export default function Home() {
     experiences,
     skillCategories,
     publicProjects,
+    privateProjects,
     internalProjects,
     rotatingWords,
   } = useProfileData();
@@ -254,6 +255,75 @@ export default function Home() {
             ))}
           </div>
 
+          {/* Private Projects */}
+          <motion.h3
+            className="text-2xl md:text-3xl font-bold text-center mt-24 mb-4"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            custom={0}
+            variants={fadeUp}
+          >
+            {t('projects.private.title')}
+          </motion.h3>
+          <motion.p
+            className="text-center text-muted-foreground text-sm mb-12 max-w-lg mx-auto"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            custom={1}
+            variants={fadeUp}
+          >
+            {t('projects.private.subtitle')}
+          </motion.p>
+
+          <div className="grid gap-6">
+            {privateProjects.map((project, i) => (
+              <motion.div
+                key={project.id}
+                className="bg-card rounded-xl border border-border overflow-hidden grid md:grid-cols-5"
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true }}
+                custom={i + 2}
+                variants={fadeUp}
+              >
+                {project.image && (
+                  <div className="md:col-span-3 aspect-video md:aspect-auto bg-muted overflow-hidden">
+                    <img
+                      src={project.image}
+                      alt={project.title}
+                      loading="lazy"
+                      className="w-full h-full object-cover object-left-top"
+                    />
+                  </div>
+                )}
+                <div className="md:col-span-2 p-6 md:p-8 flex flex-col justify-center">
+                  <div className="flex items-center gap-2 mb-1">
+                    <Lock className="size-3.5 text-muted-foreground" />
+                    <h4 className="text-lg font-semibold">{project.title}</h4>
+                  </div>
+                  <p className="text-sm text-muted-foreground mt-1">
+                    {project.subtitle}
+                  </p>
+                  <p className="text-sm text-muted-foreground font-light mt-3">
+                    {project.description}
+                  </p>
+                  <div className="flex flex-wrap gap-2 mt-4">
+                    {project.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="px-2 py-1 text-xs rounded-md bg-secondary text-secondary-foreground"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+
           {/* Internal Projects */}
           <motion.h3
             className="text-2xl md:text-3xl font-bold text-center mt-24 mb-4"
@@ -342,7 +412,7 @@ export default function Home() {
                   </p>
 
                   <div className="mt-5 flex flex-wrap gap-2">
-                    {['@BenBro4Web3', t('projects.github.badge.public'), t('projects.github.badge.prototypes'), 'Web3'].map((label) => (
+                    {['@BenBro4Web3', t('projects.github.badge.public'), t('projects.github.badge.prototypes')].map((label) => (
                       <span
                         key={label}
                         className="rounded-full border border-border/70 bg-background/70 px-3 py-1 text-xs text-muted-foreground"

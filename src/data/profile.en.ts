@@ -13,11 +13,11 @@ const profile: ProfileLocalized = {
   ...profileBase,
   title: 'Curious, open-minded &',
   titleHighlight: 'all-rounder',
-  subtitle: 'Project management · Automation · Product building',
+  subtitle: 'Project management · Business development · Automation',
   description:
-    'I love understanding, building and connecting things. IoT, SaaS, automation, reporting — what drives me is solving real-world problems.',
+    'I love understanding, building and selling practical solutions. IoT, SaaS, automation, client relationships — what drives me is solving real-world problems and winning people over.',
   objective:
-    'Open to full-time roles or freelance missions in project management, delivery, automation and reporting.',
+    'Open to full-time roles or freelance missions in project management, B2B business development, automation and reporting.',
 };
 
 const stats: Stat[] = [
@@ -29,22 +29,36 @@ const stats: Stat[] = [
 
 const experiences: Experience[] = [
   {
-    company: 'Heyliot',
-    role: 'IoT Project Manager (freelance)',
-    period: '2021 — 2024',
+    company: 'Technis / E-NNO',
+    role: 'Senior Sales Executive',
+    period: 'Since 2026',
     description:
-      'End-to-end management of multi-client IoT deployments (local authorities, industry, commercial real estate).',
+      'Business development for E-NNO remote metering and building energy monitoring solutions in French-speaking Switzerland.',
     highlights: [
+      'Managing and growing property manager and owner accounts',
+      'Pricing, quotes and HubSpot pipeline',
+      'Supporting heat index (IDC) filings in Geneva',
+      'Coordination with field teams and heating contractors',
+    ],
+  },
+  {
+    company: 'Heyliot',
+    role: 'IoT Project Manager & Business Development (freelance)',
+    period: '2024 — 2026',
+    description:
+      'End-to-end management of multi-client IoT deployments (local authorities, industry, commercial real estate), from pre-sales to go-live.',
+    highlights: [
+      'Pre-sales: demos, pricing and client quotes',
       '200+ sensors deployed (LoRaWAN, Sigfox)',
+      'Client relationships and account growth (renewals, expansions)',
       'Coordination of technical and field teams',
-      'Project tracking, acceptance testing, go-live',
       'Client reporting via Looker Studio',
     ],
   },
   {
     company: 'Sensing Vision',
     role: 'IoT Business Engineer (full-time)',
-    period: '2019 — 2021',
+    period: '2022 — 2024',
     description:
       'Sales and technical development on the B2B IoT market.',
     highlights: [
@@ -64,7 +78,7 @@ const experiences: Experience[] = [
       'End-to-end product design',
       'Automatic translation in 12 languages',
       'Multi-channel distribution (QR, Google, social)',
-      'Customer acquisition and account management',
+      'Field prospecting, closing and customer retention (hospitality)',
     ],
   },
   {
@@ -180,6 +194,20 @@ const publicProjects: ProjectItem[] = [
   },
 ];
 
+const privateProjects: ProjectItem[] = [
+  {
+    id: 'technis-target',
+    title: 'Technis Target',
+    subtitle: 'MCP tools & automation — Pre-sales qualification · Operations · Upsell',
+    description:
+      'MCP server and real-estate targeting map for French-speaking Switzerland (113,000+ buildings): federal building register (RegBL), Geneva heat index (SITG), measured LoRa coverage, property managers and owners, priority score. Plugged into Claude through business skills to qualify pre-sales prospects, automate operations (field tickets, offline gateways, heat index filings, HubSpot / Airtable quotes) and spot expansion potential in existing accounts.',
+    tags: ['MCP', 'Claude', 'Automation', 'Pre-sales', 'Upsell', 'GIS'],
+    gradient: 'linear-gradient(135deg, #0f766e, #22d3ee)',
+    image: '/images/projects/technis-target.jpg',
+    isPublic: false,
+  },
+];
+
 const internalProjects: ProjectItem[] = [
   {
     id: 'ocr-menus',
@@ -221,6 +249,7 @@ export const profileEN: LocalizedDataset = {
   experiences,
   skillCategories,
   publicProjects,
+  privateProjects,
   internalProjects,
   rotatingWords,
 };

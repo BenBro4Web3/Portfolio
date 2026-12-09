@@ -13,11 +13,11 @@ const profile: ProfileLocalized = {
   ...profileBase,
   title: 'Curieux, ouvert &',
   titleHighlight: 'touche-à-tout',
-  subtitle: 'Gestion de projet · Automatisation · Création de produits',
+  subtitle: 'Gestion de projet · Développement commercial · Automatisation',
   description:
-    "J'aime comprendre, construire et connecter les choses. IoT, SaaS, automatisation, reporting — ce qui m'anime, c'est de résoudre des problèmes concrets.",
+    "J'aime comprendre, construire et vendre des solutions concrètes. IoT, SaaS, automatisation, relation client — ce qui m'anime, c'est de résoudre des problèmes réels et de convaincre.",
   objective:
-    'Ouvert aux opportunités CDI ou missions freelance en pilotage de projets, delivery, automatisation et reporting.',
+    'Ouvert aux opportunités CDI ou missions freelance en pilotage de projets, développement commercial B2B, automatisation et reporting.',
 };
 
 const stats: Stat[] = [
@@ -29,22 +29,36 @@ const stats: Stat[] = [
 
 const experiences: Experience[] = [
   {
-    company: 'Heyliot',
-    role: 'Chef de projet IoT (indépendant)',
-    period: '2021 — 2024',
+    company: 'Technis / E-NNO',
+    role: 'Senior Sales Executive',
+    period: 'Depuis 2026',
     description:
-      'Pilotage end-to-end de déploiements IoT multi-clients (collectivités, industrie, tertiaire).',
+      'Développement commercial des solutions E-NNO de télérelève et de supervision énergétique des bâtiments en Suisse romande.',
     highlights: [
+      'Suivi et développement des comptes régies et propriétaires',
+      'Chiffrage, devis et pipeline HubSpot',
+      'Accompagnement des déclarations IDC (Genève)',
+      'Coordination avec les équipes terrain et les chauffagistes',
+    ],
+  },
+  {
+    company: 'Heyliot',
+    role: 'Chef de projet IoT & Développement commercial (indépendant)',
+    period: '2024 — 2026',
+    description:
+      'Pilotage end-to-end de déploiements IoT multi-clients (collectivités, industrie, tertiaire), de l’avant-vente à la mise en production.',
+    highlights: [
+      'Avant-vente : démos, chiffrages et devis clients',
       '+200 capteurs déployés (LoRaWAN, Sigfox)',
+      'Relation client et développement des comptes (renouvellements, extensions)',
       'Coordination équipes techniques & terrain',
-      'Suivi projet, recette, mise en production',
       'Reporting clients via Looker Studio',
     ],
   },
   {
     company: 'Sensing Vision',
     role: 'Business Engineer IoT (CDI)',
-    period: '2019 — 2021',
+    period: '2022 — 2024',
     description:
       'Développement commercial et technique sur le marché IoT B2B.',
     highlights: [
@@ -64,7 +78,7 @@ const experiences: Experience[] = [
       'Conception produit de A à Z',
       'Traduction automatique en 12 langues',
       'Diffusion multi-canaux (QR, Google, réseaux)',
-      'Acquisition et gestion clients CHR',
+      'Prospection terrain, closing et fidélisation clients CHR',
     ],
   },
   {
@@ -180,6 +194,20 @@ const publicProjects: ProjectItem[] = [
   },
 ];
 
+const privateProjects: ProjectItem[] = [
+  {
+    id: 'technis-target',
+    title: 'Technis Target',
+    subtitle: 'Outils MCP & automatisation — Qualification avant-vente · Opérations · Upsell',
+    description:
+      "Serveur MCP et carte de ciblage immobilier en Suisse romande (113 000+ bâtiments) : registre fédéral RegBL, indice de dépense de chaleur (SITG), couverture LoRa mesurée, régies et propriétaires, score de priorité. Branché à Claude via des skills métier pour qualifier un prospect avant-vente, automatiser les opérations (tickets d'intervention, box hors ligne, déclarations IDC, devis HubSpot / Airtable) et repérer le potentiel d'extension chez les clients existants.",
+    tags: ['MCP', 'Claude', 'Automatisation', 'Avant-vente', 'Upsell', 'SIG'],
+    gradient: 'linear-gradient(135deg, #0f766e, #22d3ee)',
+    image: '/images/projects/technis-target.jpg',
+    isPublic: false,
+  },
+];
+
 const internalProjects: ProjectItem[] = [
   {
     id: 'ocr-menus',
@@ -221,6 +249,7 @@ export const profileFR: LocalizedDataset = {
   experiences,
   skillCategories,
   publicProjects,
+  privateProjects,
   internalProjects,
   rotatingWords,
 };
