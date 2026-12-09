@@ -236,6 +236,9 @@ const pillars: Pillar[] = [
       'Enrichissement de données',
       'Reporting & dashboards',
       "Aide à la décision",
+      'Hermes Agent',
+      'ClaudeClaw',
+      'Infrastructure VPS & auto-hébergement',
     ],
   },
   {
@@ -412,7 +415,6 @@ const labProjects: ProjectItem[] = [
     title: 'Génération Auto Passion',
     subtitle: 'Site de négociant automobile premium',
     description: 'Vitrine avec parcours de contact et estimation de reprise.',
-    url: 'https://generationautopassion.com/',
     tags: ['Site web', 'Lead gen'],
     image: '/images/projects/generation-auto-passion.webp',
   },
@@ -488,7 +490,7 @@ export const profileFR: LocalizedDataset = {
     paragraphs: [
       "Je suis un commercial B2B qui lit la documentation technique. J'ai commencé par fonder et vendre mon propre SaaS, puis j'ai passé plusieurs années à vendre et livrer des projets IoT avant de rejoindre l'énergie et la PropTech en Suisse.",
       "Ce parcours me donne un avantage simple : je peux travailler le matin avec une équipe d'ingénieurs, l'après-midi avec un directeur financier, et m'assurer que les deux conversations décrivent le même projet.",
-      'Je construis aussi des outils — agents IA, pipelines de données, petits SaaS — surtout pour rendre mon propre travail commercial plus rapide et mieux informé.',
+      'Je construis aussi des outils — agents IA avec Hermes Agent et ClaudeClaw, pipelines de données, petits SaaS — et je maintiens l’infrastructure VPS qui rend ces services disponibles. Surtout pour rendre mon propre travail commercial plus rapide et mieux informé.',
     ],
     takeaways: [
       'Vend des solutions technologiques complexes',

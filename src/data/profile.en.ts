@@ -241,6 +241,9 @@ const pillars: Pillar[] = [
       'Data enrichment',
       'Reporting & dashboards',
       'Decision support',
+      'Hermes Agent',
+      'ClaudeClaw',
+      'VPS infrastructure & self-hosting',
     ],
   },
   {
@@ -423,7 +426,6 @@ const labProjects: ProjectItem[] = [
     title: 'Génération Auto Passion',
     subtitle: 'Premium car dealer website',
     description: 'Showcase with contact and trade-in estimate funnel.',
-    url: 'https://generationautopassion.com/',
     tags: ['Website', 'Lead gen'],
     image: '/images/projects/generation-auto-passion.webp',
   },
@@ -499,7 +501,7 @@ export const profileEN: LocalizedDataset = {
     paragraphs: [
       'I am a B2B sales executive who reads technical documentation. I started by founding and selling my own SaaS, then spent several years selling and delivering IoT projects before moving into energy and PropTech in Switzerland.',
       'That path gives me a simple advantage: I can sit with an engineering team in the morning, a CFO in the afternoon, and make sure both conversations describe the same project.',
-      'I also build tools — AI agents, data pipelines, small SaaS products — mostly to make my own sales work faster and better informed.',
+      'I also build tools — AI agents with Hermes Agent and ClaudeClaw, data pipelines, small SaaS products — and I maintain the VPS infrastructure that keeps these services available. Mostly to make my own sales work faster and better informed.',
     ],
     takeaways: [
       'Sells complex technology solutions',
