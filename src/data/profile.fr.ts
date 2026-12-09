@@ -311,7 +311,7 @@ const caseStudies: CaseStudy[] = [
       'Qualifier tôt et ne répondre qu’aux appels d’offres gagnables ; réutiliser un contenu structuré d’une réponse à l’autre.',
     technical:
       'A donné naissance à BidSight : détection automatique, scoring de pertinence et rédaction assistée par IA.',
-    results: ['Produit BidSight construit à partir de cette expérience des appels d'offres'],
+    results: ['Produit BidSight construit à partir de cette expérience des appels d’offres'],
     learnings: 'Renoncer au mauvais appel d’offres est le premier gain de productivité.',
   },
   {
