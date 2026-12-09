@@ -181,6 +181,19 @@ const publicProjects: ProjectItem[] = [
     isPublic: true,
   },
   {
+    id: 'atelier-architecte',
+    title: "aAa — Atelier d'Architecture Associés",
+    subtitle: 'Showcase site — Architecture firm',
+    description:
+      'Showcase website for an architecture firm based in Bordeaux and Lot-et-Garonne (France): social housing rehabilitation, renovation, extensions and energy retrofits. Presents projects, partners, approach and news.',
+    url: 'https://atelier-architecte.fr/',
+    cta: { label: "Explore the firm's projects", url: 'https://atelier-architecte.fr/' },
+    tags: ['Showcase site', 'Architecture', 'Renovation'],
+    gradient: 'linear-gradient(135deg, #ea580c, #f59e0b)',
+    image: '/images/projects/atelier-architecte.jpg',
+    isPublic: true,
+  },
+  {
     id: 'bidsight',
     title: 'BidSight',
     subtitle: 'SaaS — AI-powered tender monitoring & response',

@@ -181,6 +181,19 @@ const publicProjects: ProjectItem[] = [
     isPublic: true,
   },
   {
+    id: 'atelier-architecte',
+    title: "aAa — Atelier d'Architecture Associés",
+    subtitle: "Site vitrine — Agence d'architecture",
+    description:
+      "Site vitrine d'une agence d'architecture basée à Bordeaux et dans le Lot-et-Garonne : réhabilitation de logements sociaux, rénovation, extension et réhabilitation énergétique. Présentation des projets, des partenaires, de l'approche et des actualités.",
+    url: 'https://atelier-architecte.fr/',
+    cta: { label: "Découvrir les projets de l'agence", url: 'https://atelier-architecte.fr/' },
+    tags: ['Site vitrine', 'Architecture', 'Réhabilitation'],
+    gradient: 'linear-gradient(135deg, #ea580c, #f59e0b)',
+    image: '/images/projects/atelier-architecte.jpg',
+    isPublic: true,
+  },
+  {
     id: 'bidsight',
     title: 'BidSight',
     subtitle: "SaaS — Veille & réponse aux appels d'offres par IA",
