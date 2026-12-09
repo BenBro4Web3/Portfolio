@@ -1,27 +1,35 @@
 # Benjamin Brochard
 
-> Portfolio de Benjamin Brochard — Chef de projet IoT & Freelance. Sales, gestion de projet, IoT, automatisation et web.
+> Senior Sales Executive B2B basé à Lausanne (Suisse). Vente de solutions technologiques complexes — SaaS, IoT, énergie, PropTech, IA — avec une culture Sales Engineering et entrepreneuriale.
 
-Single-page portfolio (SPA) disponible en français (par défaut) et en anglais (`/en`). Les sections sont accessibles via ancres.
+Single-page site disponible en français (par défaut) et en anglais (`/en`). Les sections sont accessibles via ancres.
 
 ## Pages
 
-- [Accueil (FR)](/): Portfolio complet — hero, projets, parcours, compétences, contact.
-- [Home (EN)](/en): Full portfolio — hero, projects, experience, skills, contact.
+- [Accueil (FR)](/): Profil complet — performance commerciale, parcours, études de cas, expertise, projets, contact.
+- [Home (EN)](/en): Full profile — sales performance, experience, case studies, expertise, projects, contact.
 
 ## Sections (FR)
 
-- [Projets](/#projets): Études de cas et réalisations.
-- [Parcours](/#parcours): Expérience professionnelle.
-- [Compétences](/#competences): Stack technique et expertises.
-- [Contact](/#contact): Formulaire et coordonnées.
+- [Performance commerciale](/#performance)
+- [Parcours](/#parcours)
+- [Études de cas](/#etudes-de-cas)
+- [Expertise](/#expertise)
+- [Marché suisse](/#marche-suisse)
+- [Projets](/#projets)
+- [À propos](/#a-propos)
+- [Contact](/#contact)
 
 ## Sections (EN)
 
-- [Projects](/en#projects): Case studies and achievements.
-- [Experience](/en#experience): Professional background.
-- [Skills](/en#skills): Tech stack and expertise.
-- [Contact](/en#contact): Contact form and details.
+- [Sales performance](/en#performance)
+- [Experience](/en#experience)
+- [Case studies](/en#case-studies)
+- [Expertise](/en#expertise)
+- [Swiss market](/en#swiss-market)
+- [Projects](/en#projects)
+- [About](/en#about)
+- [Contact](/en#contact)
 
 ## Optional
 

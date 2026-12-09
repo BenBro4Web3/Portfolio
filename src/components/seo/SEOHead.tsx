@@ -13,7 +13,7 @@ interface SEOHeadProps {
 export function SEOHead({
   title,
   description,
-  image = '',
+  image = `${SITE_URL}/og-image.png`,
   type = 'website',
 }: SEOHeadProps) {
   const { profile } = useProfileData();
@@ -70,8 +70,8 @@ export function SEOHead({
     setMeta('og:description', fullDescription, true);
     setMeta('og:type', type, true);
     setMeta('og:url', canonical, true);
-    setMeta('og:locale', lang === 'fr' ? 'fr_FR' : 'en_US', true);
-    setMeta('og:locale:alternate', lang === 'fr' ? 'en_US' : 'fr_FR', true);
+    setMeta('og:locale', lang === 'fr' ? 'fr_CH' : 'en_US', true);
+    setMeta('og:locale:alternate', lang === 'fr' ? 'en_US' : 'fr_CH', true);
     setMeta('og:site_name', profile.name, true);
     if (image) setMeta('og:image', image, true);
 
@@ -101,15 +101,15 @@ export function SEOHead({
       '@type': 'Person',
       name: profile.name,
       url: canonical,
-      jobTitle:
-        lang === 'fr'
-          ? 'Chef de projet IoT — Freelance'
-          : 'IoT Project Manager — Freelance',
+      jobTitle: t('seo.jobTitle'),
       email: `mailto:${profile.email}`,
       sameAs: [profile.linkedin, profile.github],
+      knowsAbout: profile.expertise,
       address: {
         '@type': 'PostalAddress',
-        addressCountry: profile.location,
+        addressLocality: 'Lausanne',
+        addressRegion: 'VD',
+        addressCountry: 'CH',
       },
     });
   }, [
@@ -125,7 +125,7 @@ export function SEOHead({
     profile.email,
     profile.linkedin,
     profile.github,
-    profile.location,
+    profile.expertise,
     t,
   ]);
 

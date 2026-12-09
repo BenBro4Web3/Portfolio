@@ -4,11 +4,13 @@ import { profileEN } from './profile.en';
 import type { LocalizedDataset } from './profile.shared';
 
 export type {
+  CaseStudy,
   Experience,
-  SkillCategory,
+  Kpi,
+  KpiKind,
+  Pillar,
   ProjectItem,
   ProfileLocalized,
-  Stat,
   LocalizedDataset,
 } from './profile.shared';
 
