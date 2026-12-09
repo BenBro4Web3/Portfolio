@@ -22,6 +22,9 @@ export const translations = {
     // Projects
     'projects.kicker': 'Réalisations',
     'projects.title': 'Projets publics',
+    'projects.private.title': 'Projets privés',
+    'projects.private.subtitle':
+      "Outils MCP et automatisations construits pour la qualification avant-vente, les opérations et l'upsell.",
     'projects.internal.title': 'Projets internes',
     'projects.internal.subtitle':
       'Outils et automatisations développés en interne. Non publiables (données clients, propriété intellectuelle).',
@@ -82,6 +85,9 @@ export const translations = {
     // Projects
     'projects.kicker': 'Work',
     'projects.title': 'Public projects',
+    'projects.private.title': 'Private projects',
+    'projects.private.subtitle':
+      'MCP tools and automations built for pre-sales qualification, operations and upsell.',
     'projects.internal.title': 'Internal projects',
     'projects.internal.subtitle':
       'Tools and automations built in-house. Not publishable (client data, IP).',

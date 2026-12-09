@@ -52,6 +52,7 @@ export interface LocalizedDataset {
   experiences: Experience[];
   skillCategories: SkillCategory[];
   publicProjects: ProjectItem[];
+  privateProjects: ProjectItem[];
   internalProjects: ProjectItem[];
   rotatingWords: string[];
 }
