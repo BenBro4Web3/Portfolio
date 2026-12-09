@@ -2,52 +2,105 @@ export const translations = {
   fr: {
     // Nav
     'nav.home': 'Accueil',
-    'nav.projects': 'Projets',
     'nav.experience': 'Parcours',
-    'nav.skills': 'Compétences',
+    'nav.cases': 'Études de cas',
+    'nav.expertise': 'Expertise',
+    'nav.projects': 'Projets',
+    'nav.about': 'À propos',
     'nav.contact': 'Contact',
+    'nav.menu': 'Menu',
+    'nav.language': 'Langue',
+    'nav.skip': 'Aller au contenu',
 
-    // Slugs (anchor ids)
+    // Slugs (anchor ids) — keep in sync with src/i18n/hash.ts
     'slug.home': 'accueil',
-    'slug.projects': 'projets',
+    'slug.performance': 'performance',
     'slug.experience': 'parcours',
-    'slug.skills': 'competences',
+    'slug.cases': 'etudes-de-cas',
+    'slug.expertise': 'expertise',
+    'slug.swiss': 'marche-suisse',
+    'slug.projects': 'projets',
+    'slug.about': 'a-propos',
     'slug.contact': 'contact',
 
     // Hero
-    'hero.iLove': "J'aime",
-    'hero.cta.contact': 'Me contacter',
-    'hero.scroll': 'Descendre',
+    'hero.cta.experience': 'Voir mon parcours',
+    'hero.cta.cv': 'Télécharger mon CV',
+    'hero.cta.linkedin': 'Me suivre sur LinkedIn',
+    'hero.mix.title': 'Profil',
+    'hero.mix.caption': 'Répartition de mon activité',
 
-    // Projects
-    'projects.kicker': 'Réalisations',
-    'projects.title': 'Projets publics',
-    'projects.private.title': 'Side projects',
-    'projects.private.subtitle':
-      'Outils MCP, automatisations et SaaS construits en parallèle : qualification avant-vente, opérations, upsell et prospection.',
-    'projects.internal.title': 'Projets internes',
-    'projects.internal.subtitle':
-      'Outils et automatisations développés en interne. Non publiables (données clients, propriété intellectuelle).',
-    'projects.github.tagline':
-      'Une vue directe sur mon profil GitHub pour parcourir mes dépôts publics, mes prototypes et mes expérimentations.',
-    'projects.github.viewProfile': 'Voir le profil',
-    'projects.github.badge.public': 'Code public',
-    'projects.github.badge.prototypes': 'Prototypes',
-    'projects.github.heatmapAlt': 'Carte de chaleur des contributions GitHub de BenBro4Web3',
+    // Performance
+    'performance.kicker': 'Performance commerciale',
+    'performance.title': 'Des faits, pas des adjectifs.',
+    'performance.lead':
+      'Les chiffres publiés ici sont vérifiables. Chiffre d’affaires, contrats signés, pipeline et opportunités identifiées sont toujours distingués.',
+    'performance.cycle': 'Cycles de vente complexes',
+    'performance.markets': 'Secteurs adressés',
+    'performance.buyers': 'Interlocuteurs',
+    'performance.pending': 'À valider — masqué en production',
+    'kpi.revenue': 'CA réalisé',
+    'kpi.signed': 'Signé',
+    'kpi.pipeline': 'Pipeline',
+    'kpi.identified': 'Identifié',
+    'kpi.attainment': 'Objectifs',
+    'kpi.track': 'Parcours',
 
     // Experience
     'experience.kicker': 'Parcours',
-    'experience.title': 'Expériences clés',
+    'experience.title': 'Vendre, comprendre, livrer.',
+    'experience.lead':
+      'Chaque poste a ajouté une couche : la vente, la technique, puis le marché suisse.',
+    'experience.context': 'Contexte & marché',
+    'experience.responsibilities': 'Responsabilités commerciales',
+    'experience.clients': 'Clients',
+    'experience.technical': 'Enjeux techniques',
+    'experience.results': 'Résultats',
+    'experience.skills': 'Compétences développées',
+    'experience.more': 'Détails',
+    'experience.less': 'Réduire',
 
-    // Skills
-    'skills.kicker': 'Expertise',
-    'skills.title': 'Compétences & outils',
+    // Case studies
+    'cases.kicker': 'Études de cas',
+    'cases.title': 'Comment je crée de la valeur commerciale.',
+    'cases.lead':
+      'Situations anonymisées. Aucune donnée client ni information commerciale interne n’est publiée.',
+    'cases.context': 'Contexte',
+    'cases.challenge': 'Enjeu business',
+    'cases.strategy': 'Stratégie commerciale',
+    'cases.technical': 'Approche technique',
+    'cases.results': 'Résultats',
+    'cases.learnings': 'Enseignements',
+
+    // Expertise
+    'expertise.kicker': 'ADN professionnel',
+    'expertise.title': 'Quatre piliers, un seul objectif : vendre mieux.',
+
+    // Swiss market
+    'swiss.kicker': 'Marché suisse',
+    'swiss.timezone': 'Fuseau horaire',
+
+    // Projects
+    'projects.kicker': 'Projets & ventures',
+    'projects.title': 'Des produits construits pour un problème business.',
+    'projects.value': 'Valeur',
+    'projects.visit': 'Voir le site',
+    'projects.confidential': 'Usage interne',
+    'projects.zoom': 'Agrandir la capture',
+    'lab.title': 'The Lab',
+    'lab.lead': 'Sites, outils internes et expérimentations. Le terrain de jeu qui alimente le reste.',
+    'lab.github': 'Code public, prototypes et expérimentations sur GitHub',
+    'lab.githubAlt': 'Carte de contributions GitHub de BenBro4Web3',
+
+    // About
+    'about.kicker': 'À propos',
+    'about.title': 'Un commercial qui comprend ce qu’il vend.',
+    'about.remember': 'En trois points',
 
     // Contact
     'contact.kicker': 'Contact',
-    'contact.title': 'Travaillons ensemble',
-    'contact.invite':
-      "N'hésitez pas à me contacter pour discuter de vos projets ou opportunités.",
+    'contact.email': 'Email',
+    'contact.cv': 'CV (PDF)',
 
     // Footer
     'footer.rights': 'Tous droits réservés.',
@@ -56,61 +109,115 @@ export const translations = {
     'lightbox.close': 'Fermer',
 
     // SEO
-    'seo.title': 'Benjamin Brochard — Chef de projet IoT & Freelance',
+    'seo.title': 'Benjamin Brochard — Senior Sales Executive & Sales Engineering | Suisse',
     'seo.description':
-      "Portfolio de Benjamin Brochard — IoT, gestion de projet, automatisation, web. Curieux, ouvert & touche-à-tout.",
+      'Senior Sales Executive B2B basé à Lausanne. Vente de solutions technologiques complexes (SaaS, IoT, énergie, PropTech, IA) avec une vraie culture Sales Engineering.',
     'seo.keywords':
-      'chef de projet IoT, freelance, automatisation, SaaS, LoRaWAN, Benjamin Brochard, gestion de projet, B2B',
+      'Senior Sales Executive, Sales Engineering, business development, vente B2B, Suisse romande, Lausanne, SaaS, IoT, énergie, PropTech, IA, Benjamin Brochard',
+    'seo.jobTitle': 'Senior Sales Executive',
   },
   en: {
     // Nav
     'nav.home': 'Home',
-    'nav.projects': 'Projects',
     'nav.experience': 'Experience',
-    'nav.skills': 'Skills',
+    'nav.cases': 'Case Studies',
+    'nav.expertise': 'Expertise',
+    'nav.projects': 'Projects',
+    'nav.about': 'About',
     'nav.contact': 'Contact',
+    'nav.menu': 'Menu',
+    'nav.language': 'Language',
+    'nav.skip': 'Skip to content',
 
-    // Slugs (anchor ids)
+    // Slugs (anchor ids) — keep in sync with src/i18n/hash.ts
     'slug.home': 'home',
-    'slug.projects': 'projects',
+    'slug.performance': 'performance',
     'slug.experience': 'experience',
-    'slug.skills': 'skills',
+    'slug.cases': 'case-studies',
+    'slug.expertise': 'expertise',
+    'slug.swiss': 'swiss-market',
+    'slug.projects': 'projects',
+    'slug.about': 'about',
     'slug.contact': 'contact',
 
     // Hero
-    'hero.iLove': 'I love to',
-    'hero.cta.contact': 'Get in touch',
-    'hero.scroll': 'Scroll down',
+    'hero.cta.experience': 'Explore my experience',
+    'hero.cta.cv': 'Download my CV',
+    'hero.cta.linkedin': 'Connect on LinkedIn',
+    'hero.mix.title': 'Profile',
+    'hero.mix.caption': 'How my work splits',
 
-    // Projects
-    'projects.kicker': 'Work',
-    'projects.title': 'Public projects',
-    'projects.private.title': 'Side projects',
-    'projects.private.subtitle':
-      'MCP tools, automations and SaaS built on the side: pre-sales qualification, operations, upsell and prospecting.',
-    'projects.internal.title': 'Internal projects',
-    'projects.internal.subtitle':
-      'Tools and automations built in-house. Not publishable (client data, IP).',
-    'projects.github.tagline':
-      'A direct view of my GitHub profile to browse my public repositories, prototypes and experiments.',
-    'projects.github.viewProfile': 'View profile',
-    'projects.github.badge.public': 'Public code',
-    'projects.github.badge.prototypes': 'Prototypes',
-    'projects.github.heatmapAlt': 'GitHub contribution heatmap of BenBro4Web3',
+    // Performance
+    'performance.kicker': 'Sales performance',
+    'performance.title': 'Facts, not adjectives.',
+    'performance.lead':
+      'Figures published here are verifiable. Revenue, signed contracts, pipeline and identified opportunities are always kept apart.',
+    'performance.cycle': 'Complex sales cycles',
+    'performance.markets': 'Sectors',
+    'performance.buyers': 'Buyers',
+    'performance.pending': 'To validate — hidden in production',
+    'kpi.revenue': 'Revenue',
+    'kpi.signed': 'Signed',
+    'kpi.pipeline': 'Pipeline',
+    'kpi.identified': 'Identified',
+    'kpi.attainment': 'Targets',
+    'kpi.track': 'Track record',
 
     // Experience
-    'experience.kicker': 'Career',
-    'experience.title': 'Key experiences',
+    'experience.kicker': 'Experience',
+    'experience.title': 'Sell, understand, deliver.',
+    'experience.lead':
+      'Each role added a layer: selling, then technology, then the Swiss market.',
+    'experience.context': 'Context & market',
+    'experience.responsibilities': 'Sales responsibilities',
+    'experience.clients': 'Customers',
+    'experience.technical': 'Technical challenges',
+    'experience.results': 'Results',
+    'experience.skills': 'Skills developed',
+    'experience.more': 'Details',
+    'experience.less': 'Collapse',
 
-    // Skills
-    'skills.kicker': 'Expertise',
-    'skills.title': 'Skills & tools',
+    // Case studies
+    'cases.kicker': 'Case studies',
+    'cases.title': 'How I create commercial value.',
+    'cases.lead':
+      'Anonymised situations. No customer data or internal commercial information is published.',
+    'cases.context': 'Context',
+    'cases.challenge': 'Business challenge',
+    'cases.strategy': 'Sales strategy',
+    'cases.technical': 'Technical approach',
+    'cases.results': 'Results',
+    'cases.learnings': 'Key learnings',
+
+    // Expertise
+    'expertise.kicker': 'Professional DNA',
+    'expertise.title': 'Four pillars, one goal: selling better.',
+
+    // Swiss market
+    'swiss.kicker': 'Swiss market',
+    'swiss.timezone': 'Timezone',
+
+    // Projects
+    'projects.kicker': 'Selected projects & ventures',
+    'projects.title': 'Products built around a business problem.',
+    'projects.value': 'Value',
+    'projects.visit': 'Visit website',
+    'projects.confidential': 'Internal use',
+    'projects.zoom': 'Enlarge screenshot',
+    'lab.title': 'The Lab',
+    'lab.lead': 'Websites, internal tools and experiments. The playground that feeds the rest.',
+    'lab.github': 'Public code, prototypes and experiments on GitHub',
+    'lab.githubAlt': 'GitHub contribution heatmap of BenBro4Web3',
+
+    // About
+    'about.kicker': 'About',
+    'about.title': 'A sales executive who understands what he sells.',
+    'about.remember': 'In three points',
 
     // Contact
     'contact.kicker': 'Contact',
-    'contact.title': "Let's work together",
-    'contact.invite':
-      'Feel free to reach out to discuss your projects or opportunities.',
+    'contact.email': 'Email',
+    'contact.cv': 'CV (PDF)',
 
     // Footer
     'footer.rights': 'All rights reserved.',
@@ -119,11 +226,12 @@ export const translations = {
     'lightbox.close': 'Close',
 
     // SEO
-    'seo.title': 'Benjamin Brochard — IoT Project Manager & Freelance',
+    'seo.title': 'Benjamin Brochard — Senior Sales Executive & Sales Engineering | Switzerland',
     'seo.description':
-      'Portfolio of Benjamin Brochard — IoT, project management, automation, web. Curious, open-minded & all-rounder.',
+      'Senior B2B Sales Executive based in Lausanne. Selling complex technology (SaaS, IoT, energy, PropTech, AI) with a genuine Sales Engineering background.',
     'seo.keywords':
-      'IoT project manager, freelance, automation, SaaS, LoRaWAN, Benjamin Brochard, project management, B2B',
+      'Senior Sales Executive, Sales Engineering, business development, B2B sales, Switzerland, Lausanne, SaaS, IoT, energy, PropTech, AI, Benjamin Brochard',
+    'seo.jobTitle': 'Senior Sales Executive',
   },
 } as const;
 
