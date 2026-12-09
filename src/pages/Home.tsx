@@ -289,18 +289,26 @@ export default function Home() {
                 variants={fadeUp}
               >
                 {project.image && (
-                  <div className="md:col-span-3 aspect-video md:aspect-auto bg-muted overflow-hidden">
+                  <button
+                    type="button"
+                    className="group md:col-span-3 aspect-video md:aspect-auto bg-muted overflow-hidden relative cursor-zoom-in"
+                    onClick={() => setLightboxImage({ src: project.image!, alt: project.title })}
+                    aria-label={project.title}
+                  >
                     <img
                       src={project.image}
                       alt={project.title}
                       loading="lazy"
-                      className="w-full h-full object-cover object-left-top"
+                      className="w-full h-full object-cover object-left-top group-hover:scale-105 transition-transform duration-500"
                     />
-                  </div>
+                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                      <ZoomIn className="size-5 text-white opacity-0 group-hover:opacity-100 transition-opacity" />
+                    </div>
+                  </button>
                 )}
                 <div className="md:col-span-2 p-6 md:p-8 flex flex-col justify-center">
                   <div className="flex items-center gap-2 mb-1">
-                    <Lock className="size-3.5 text-muted-foreground" />
+                    {!project.isPublic && <Lock className="size-3.5 text-muted-foreground" />}
                     <h4 className="text-lg font-semibold">{project.title}</h4>
                   </div>
                   <p className="text-sm text-muted-foreground mt-1">
@@ -319,6 +327,17 @@ export default function Home() {
                       </span>
                     ))}
                   </div>
+                  {project.cta && (
+                    <a
+                      href={project.cta.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="self-start inline-flex items-center gap-2 mt-5 px-4 py-2 text-sm font-medium bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 transition-colors"
+                    >
+                      {project.cta.label}
+                      <ExternalLink className="size-3.5" />
+                    </a>
+                  )}
                 </div>
               </motion.div>
             ))}

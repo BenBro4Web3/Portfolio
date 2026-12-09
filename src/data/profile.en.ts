@@ -130,18 +130,6 @@ const publicProjects: ProjectItem[] = [
     isPublic: true,
   },
   {
-    id: 'biencible',
-    title: 'Biencible',
-    subtitle: 'SaaS — Property/client matching for real estate agents',
-    description:
-      'Real estate prospecting platform: aggregates new listings, automatically matches them against client criteria, competitive monitoring and map view. Fast screener (1 click per listing) with continuously refreshed data.',
-    cta: { label: 'Request a demo', url: hubspotDemoUrl },
-    tags: ['SaaS', 'Real estate', 'Matching', 'Prospecting'],
-    gradient: 'linear-gradient(135deg, #0f3d3e, #14b8a6)',
-    image: '/images/projects/biencible.jpg',
-    isPublic: true,
-  },
-  {
     id: 'breizh-car-clean',
     title: 'Breizh Car Clean',
     subtitle: 'Showcase site — On-site car cleaning',
@@ -218,6 +206,18 @@ const privateProjects: ProjectItem[] = [
     gradient: 'linear-gradient(135deg, #0f766e, #22d3ee)',
     image: '/images/projects/technis-target.jpg',
     isPublic: false,
+  },
+  {
+    id: 'biencible',
+    title: 'Biencible',
+    subtitle: 'SaaS — Property/client matching for real estate agents',
+    description:
+      'Real estate prospecting platform: aggregates new listings, automatically matches them against client criteria, competitive monitoring and map view. Fast screener (1 click per listing) with continuously refreshed data.',
+    cta: { label: 'Request a demo', url: hubspotDemoUrl },
+    tags: ['SaaS', 'Real estate', 'Matching', 'Prospecting'],
+    gradient: 'linear-gradient(135deg, #0f3d3e, #14b8a6)',
+    image: '/images/projects/biencible.jpg',
+    isPublic: true,
   },
 ];
 
