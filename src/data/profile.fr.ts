@@ -367,14 +367,14 @@ const featuredProjects: ProjectItem[] = [
     image: '/images/projects/biencible.webp',
   },
   {
-    id: 'technis-target',
-    title: 'Technis Target',
-    subtitle: 'Sales intelligence — MCP & automatisation',
+    id: 'sales-intelligence-mcp',
+    title: 'Sales Intelligence - Real Estate MCP',
+    subtitle: 'MCP & automatisation — Avant-vente · Upsell',
     description:
       'Carte de ciblage et serveur MCP couvrant plus de 113 000 bâtiments en Suisse romande (registre fédéral RegBL, IDC genevois, couverture LoRa, propriétaires et régies), branchés à Claude via des skills métier.',
     value: "Qualifie un prospect avant le premier appel et fait ressortir le potentiel d'extension chez les clients existants.",
     tags: ['MCP', 'Claude', 'Avant-vente', 'Upsell'],
-    image: '/images/projects/technis-target.webp',
+    image: '/images/projects/sales-intelligence-mcp.webp',
     confidential: true,
   },
 ];

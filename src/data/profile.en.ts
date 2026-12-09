@@ -378,14 +378,14 @@ const featuredProjects: ProjectItem[] = [
     image: '/images/projects/biencible.webp',
   },
   {
-    id: 'technis-target',
-    title: 'Technis Target',
-    subtitle: 'Sales intelligence — MCP & automation',
+    id: 'sales-intelligence-mcp',
+    title: 'Sales Intelligence - Real Estate MCP',
+    subtitle: 'MCP & automation — Pre-sales · Upsell',
     description:
       'Targeting map and MCP server covering 113,000+ buildings in French-speaking Switzerland (federal building register, Geneva heat index, LoRa coverage, owners and property managers), connected to Claude through business skills.',
     value: 'Qualifies prospects before the first call and surfaces expansion potential in existing accounts.',
     tags: ['MCP', 'Claude', 'Pre-sales', 'Upsell'],
-    image: '/images/projects/technis-target.webp',
+    image: '/images/projects/sales-intelligence-mcp.webp',
     confidential: true,
   },
 ];
