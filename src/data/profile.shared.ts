@@ -138,7 +138,7 @@ export interface LocalizedDataset {
 export const profileBase: ProfileBase = {
   name: 'Benjamin Brochard',
   email: 'benjamin.brochard@gmail.com',
-  linkedin: 'https://linkedin.com/in/benjaminbrochard',
+  linkedin: 'https://www.linkedin.com/in/benjamin-brochard/',
   github: 'https://github.com/BenBro4Web3',
   portrait: null,
   cvUrl: null,

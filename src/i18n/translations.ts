@@ -32,7 +32,7 @@ export const translations = {
 
     // Performance
     'performance.kicker': 'Performance commerciale',
-    'performance.title': 'Des faits, pas des adjectifs.',
+    'performance.title': 'Des faits, pas des adjectifs. 📊',
     'performance.lead':
       'Les chiffres publiés ici sont vérifiables. Chiffre d’affaires, contrats signés, pipeline et opportunités identifiées sont toujours distingués.',
     'performance.cycle': 'Cycles de vente complexes',
@@ -48,7 +48,7 @@ export const translations = {
 
     // Experience
     'experience.kicker': 'Parcours',
-    'experience.title': 'Vendre, comprendre, livrer.',
+    'experience.title': 'Vendre, comprendre, livrer. 🧭',
     'experience.lead':
       'Chaque poste a ajouté une couche : la vente, la technique, puis le marché suisse.',
     'experience.context': 'Contexte & marché',
@@ -62,7 +62,7 @@ export const translations = {
 
     // Case studies
     'cases.kicker': 'Études de cas',
-    'cases.title': 'Comment je crée de la valeur commerciale.',
+    'cases.title': 'Comment je crée de la valeur commerciale. 💡',
     'cases.lead':
       'Situations anonymisées. Aucune donnée client ni information commerciale interne n’est publiée.',
     'cases.context': 'Contexte',
@@ -74,7 +74,7 @@ export const translations = {
 
     // Expertise
     'expertise.kicker': 'ADN professionnel',
-    'expertise.title': 'Quatre piliers, un seul objectif : vendre mieux.',
+    'expertise.title': 'Quatre piliers, un seul objectif : vendre mieux. 🎯',
 
     // Swiss market
     'swiss.kicker': 'Marché suisse',
@@ -82,19 +82,19 @@ export const translations = {
 
     // Projects
     'projects.kicker': 'Projets & ventures',
-    'projects.title': 'Des produits construits pour un problème business.',
+    'projects.title': 'Des produits construits pour un problème business. 🚀',
     'projects.value': 'Valeur',
     'projects.visit': 'Voir le site',
     'projects.confidential': 'Usage interne',
     'projects.zoom': 'Agrandir la capture',
-    'lab.title': 'The Lab',
-    'lab.lead': 'Sites, outils internes et expérimentations. Le terrain de jeu qui alimente le reste.',
+    'lab.title': '🧪 The Lab',
+    'lab.lead': 'Sites, outils internes et expérimentations. Le terrain de jeu qui alimente le reste. 🎨',
     'lab.github': 'Code public, prototypes et expérimentations sur GitHub',
     'lab.githubAlt': 'Carte de contributions GitHub de BenBro4Web3',
 
     // About
     'about.kicker': 'À propos',
-    'about.title': 'Un commercial qui comprend ce qu’il vend.',
+    'about.title': 'Un commercial qui comprend ce qu’il vend. 🧠',
     'about.remember': 'En trois points',
 
     // Contact
@@ -149,7 +149,7 @@ export const translations = {
 
     // Performance
     'performance.kicker': 'Sales performance',
-    'performance.title': 'Facts, not adjectives.',
+    'performance.title': 'Facts, not adjectives. 📊',
     'performance.lead':
       'Figures published here are verifiable. Revenue, signed contracts, pipeline and identified opportunities are always kept apart.',
     'performance.cycle': 'Complex sales cycles',
@@ -165,7 +165,7 @@ export const translations = {
 
     // Experience
     'experience.kicker': 'Experience',
-    'experience.title': 'Sell, understand, deliver.',
+    'experience.title': 'Sell, understand, deliver. 🧭',
     'experience.lead':
       'Each role added a layer: selling, then technology, then the Swiss market.',
     'experience.context': 'Context & market',
@@ -179,7 +179,7 @@ export const translations = {
 
     // Case studies
     'cases.kicker': 'Case studies',
-    'cases.title': 'How I create commercial value.',
+    'cases.title': 'How I create commercial value. 💡',
     'cases.lead':
       'Anonymised situations. No customer data or internal commercial information is published.',
     'cases.context': 'Context',
@@ -191,7 +191,7 @@ export const translations = {
 
     // Expertise
     'expertise.kicker': 'Professional DNA',
-    'expertise.title': 'Four pillars, one goal: selling better.',
+    'expertise.title': 'Four pillars, one goal: selling better. 🎯',
 
     // Swiss market
     'swiss.kicker': 'Swiss market',
@@ -199,19 +199,19 @@ export const translations = {
 
     // Projects
     'projects.kicker': 'Selected projects & ventures',
-    'projects.title': 'Products built around a business problem.',
+    'projects.title': 'Products built around a business problem. 🚀',
     'projects.value': 'Value',
     'projects.visit': 'Visit website',
     'projects.confidential': 'Internal use',
     'projects.zoom': 'Enlarge screenshot',
-    'lab.title': 'The Lab',
-    'lab.lead': 'Websites, internal tools and experiments. The playground that feeds the rest.',
+    'lab.title': '🧪 The Lab',
+    'lab.lead': 'Websites, internal tools and experiments. The playground that feeds the rest. 🎨',
     'lab.github': 'Public code, prototypes and experiments on GitHub',
     'lab.githubAlt': 'GitHub contribution heatmap of BenBro4Web3',
 
     // About
     'about.kicker': 'About',
-    'about.title': 'A sales executive who understands what he sells.',
+    'about.title': 'A sales executive who understands what he sells. 🧠',
     'about.remember': 'In three points',
 
     // Contact
