@@ -183,9 +183,9 @@ export function Projects() {
     <Section id={t('slug.projects')} className="border-t border-border">
       <SectionHeader index="06" kicker={t('projects.kicker')} title={t('projects.title')} />
 
-      <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-4 md:grid-cols-2">
         {first && (
-          <Reveal className="md:col-span-2 lg:col-span-3">
+          <Reveal className="md:col-span-2">
             <FeaturedCard project={first} onZoom={setImage} large />
           </Reveal>
         )}

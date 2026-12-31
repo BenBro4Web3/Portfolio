@@ -16,14 +16,14 @@ const profile: ProfileLocalized = {
   ...profileBase,
   role: 'Senior Sales Executive.',
   roleAccent: 'Engineering mindset.',
-  tagline: 'Turning complex technology into measurable business growth.',
+  tagline: 'Turning complex technology into measurable business growth. 📈',
   location: 'Based in Lausanne, Switzerland.',
   expertise: ['Enterprise Sales', 'Sales Engineering', 'SaaS', 'IoT', 'Energy', 'AI'],
   mix: [
-    { label: 'Sales & Business Development', weight: 50 },
-    { label: 'Sales Engineering', weight: 25 },
-    { label: 'Entrepreneurship & Product', weight: 15 },
-    { label: 'AI & Automation', weight: 10 },
+    { label: '🤝 Sales & Business Development', weight: 50 },
+    { label: '🛠️ Sales Engineering', weight: 25 },
+    { label: '🚀 Entrepreneurship & Product', weight: 15 },
+    { label: '🤖 AI & Automation', weight: 10 },
   ],
 };
 
@@ -32,7 +32,7 @@ const performance: PerformanceData = {
     {
       id: 'sensors',
       kind: 'track',
-      label: 'IoT sensors deployed',
+      label: '📡 IoT sensors deployed',
       value: 200,
       suffix: '+',
       detail: 'LoRaWAN & Sigfox, multi-client projects sold and delivered',
@@ -41,7 +41,7 @@ const performance: PerformanceData = {
     {
       id: 'since',
       kind: 'track',
-      label: 'Selling B2B technology since',
+      label: '📅 Selling B2B technology since',
       value: 2020,
       year: true,
       detail: 'Founder first, then IoT, energy and PropTech',
@@ -50,7 +50,7 @@ const performance: PerformanceData = {
     {
       id: 'markets',
       kind: 'track',
-      label: 'Markets',
+      label: '🌍 Markets',
       value: 2,
       detail: 'France · Switzerland',
       published: true,
@@ -94,7 +94,7 @@ const performance: PerformanceData = {
     },
   ],
   cycle: ['Discovery', 'Demo / POC', 'Proposal', 'Negotiation', 'Deployment', 'Expansion'],
-  markets: ['Energy & buildings', 'PropTech', 'IoT / LoRaWAN', 'B2B SaaS', 'Public sector', 'Hospitality'],
+  markets: ['⚡ Energy & buildings', '🏢 PropTech', '📡 IoT / LoRaWAN', '💻 B2B SaaS', '🏛️ Public sector', '🍽️ Hospitality'],
   buyers: [
     'Property managers',
     'Building owners',
@@ -108,7 +108,7 @@ const performance: PerformanceData = {
 const experiences: Experience[] = [
   {
     id: 'technis',
-    company: 'Technis / E-NNO',
+    company: '⚡ Technis / E-NNO',
     role: 'Senior Sales Executive',
     period: 'Since 2026',
     location: 'French-speaking Switzerland',
@@ -131,7 +131,7 @@ const experiences: Experience[] = [
   },
   {
     id: 'heyliot',
-    company: 'Heyliot',
+    company: '📡 Heyliot',
     role: 'IoT Project Manager & Business Development (freelance)',
     period: '2024 — 2026',
     summary:
@@ -151,7 +151,7 @@ const experiences: Experience[] = [
   },
   {
     id: 'sensing-vision',
-    company: 'Sensing Vision',
+    company: '🛰️ Sensing Vision',
     role: 'IoT Business Engineer (full-time)',
     period: '2022 — 2024',
     summary: 'Sales and technical development on the B2B IoT market.',
@@ -169,7 +169,7 @@ const experiences: Experience[] = [
   },
   {
     id: 'restranslate',
-    company: 'ResTranslate',
+    company: '🍽️ ResTranslate',
     role: 'Founder',
     period: 'Since 2020',
     summary: 'Built and sold a B2B SaaS of multilingual digital menus for hospitality.',
@@ -187,7 +187,7 @@ const experiences: Experience[] = [
   },
   {
     id: 'teaching',
-    company: 'Teaching',
+    company: '🎓 Teaching',
     role: 'IoT & Connected Objects lecturer',
     period: 'Occasional',
     summary: 'IoT and LPWAN lectures for the Digital Strategy Master’s programme at the University of Rennes 1.',
@@ -203,7 +203,7 @@ const experiences: Experience[] = [
 const pillars: Pillar[] = [
   {
     id: 'business',
-    title: 'Business & Enterprise Sales',
+    title: '🤝 Business & Enterprise Sales',
     lead: 'Complex B2B sales, from first contact to signed contract.',
     items: [
       'Complex B2B sales',
@@ -217,7 +217,7 @@ const pillars: Pillar[] = [
   },
   {
     id: 'engineering',
-    title: 'Sales Engineering',
+    title: '🛠️ Sales Engineering',
     lead: 'Speaking to engineers and decision-makers in the same meeting.',
     items: [
       'Technical discovery',
@@ -231,8 +231,8 @@ const pillars: Pillar[] = [
   },
   {
     id: 'ai',
-    title: 'AI, Data & Automation',
-    lead: 'Tools that make a sales team faster and better informed.',
+    title: '🤖 AI, Data & Automation',
+    lead: 'Tools that make a sales team faster and better informed. 🤖',
     items: [
       'AI agents',
       'MCP',
@@ -248,7 +248,7 @@ const pillars: Pillar[] = [
   },
   {
     id: 'product',
-    title: 'Entrepreneurship & Product',
+    title: '🚀 Entrepreneurship & Product',
     lead: 'Building, pricing and selling my own products.',
     items: [
       'SaaS product creation',
@@ -264,7 +264,7 @@ const pillars: Pillar[] = [
 const caseStudies: CaseStudy[] = [
   {
     id: 'iot',
-    label: 'IoT solution sales',
+    label: '📡 IoT solution sales',
     title: 'Selling measurement outcomes, not sensors',
     sector: 'IoT · Local authorities · Industry · Real estate',
     context:
@@ -281,7 +281,7 @@ const caseStudies: CaseStudy[] = [
   },
   {
     id: 'energy',
-    label: 'Energy & PropTech',
+    label: '⚡ Energy & PropTech',
     title: 'Using regulation as a door opener',
     sector: 'Energy · Buildings · French-speaking Switzerland',
     context:
@@ -298,7 +298,7 @@ const caseStudies: CaseStudy[] = [
   },
   {
     id: 'accounts',
-    label: 'Account development',
+    label: '🌱 Account development',
     title: 'Growing existing accounts with data',
     sector: 'Energy · IoT · Key accounts',
     context:
@@ -314,7 +314,7 @@ const caseStudies: CaseStudy[] = [
   },
   {
     id: 'tenders',
-    label: 'Public tenders',
+    label: '📑 Public tenders',
     title: 'From answering tenders to building a tool for it',
     sector: 'Public procurement · B2B',
     context: 'Public tender responses for IoT solutions at Sensing Vision.',
@@ -323,13 +323,13 @@ const caseStudies: CaseStudy[] = [
     strategy:
       'Qualify early and only answer tenders the offer can win; reuse structured content across responses.',
     technical:
-      'Led to BidSight: automatic tender detection, relevance scoring and AI-assisted response writing.',
-    results: ['BidSight product built from this tender experience'],
+      'Led to a dedicated tool: automatic tender detection, relevance scoring and AI-assisted response writing.',
+    results: ['Tool built from this tender experience'],
     learnings: 'Saying no to the wrong tender is the first productivity gain.',
   },
   {
     id: 'saas',
-    label: 'SaaS creation',
+    label: '🚀 SaaS creation',
     title: 'Founding, pricing and selling a B2B SaaS',
     sector: 'Hospitality · SaaS',
     context: 'ResTranslate: multilingual digital menus for restaurants with international guests.',
@@ -349,7 +349,7 @@ const featuredProjects: ProjectItem[] = [
   {
     id: 'restranslate',
     title: 'ResTranslate',
-    subtitle: 'B2B SaaS — Founder',
+    subtitle: '🍽️ B2B SaaS — Founder',
     description:
       'Digital menus translated into 12 languages, distributed via QR code, Google Business and social media. Extended with an online booking module.',
     value: 'Helps restaurants sell to international guests without printing new menus.',
@@ -359,20 +359,9 @@ const featuredProjects: ProjectItem[] = [
     image: '/images/projects/restranslate.webp',
   },
   {
-    id: 'bidsight',
-    title: 'BidSight',
-    subtitle: 'AI for public tenders',
-    description:
-      'Automatic tender detection with relevance scoring and AI-assisted response writing. Tracks the full cycle: signals, opportunities, submissions.',
-    value: 'Lets sales teams spend their time on tenders they can actually win.',
-    cta: { label: 'Book a demo', url: hubspotDemoUrl },
-    tags: ['AI', 'Public tenders', 'SaaS'],
-    image: '/images/projects/bidsight.webp',
-  },
-  {
     id: 'biencible',
     title: 'Biencible',
-    subtitle: 'Sales intelligence for real estate',
+    subtitle: '🏠 Sales intelligence for real estate',
     description:
       'Aggregates new listings, matches them automatically against client criteria, with competitive monitoring and a map view.',
     value: 'Real estate agents call the right client first, minutes after a listing appears.',
@@ -383,7 +372,7 @@ const featuredProjects: ProjectItem[] = [
   {
     id: 'sales-intelligence-mcp',
     title: 'Sales Intelligence - Real Estate MCP',
-    subtitle: 'MCP & automation — Pre-sales · Upsell',
+    subtitle: '🗺️ MCP & automation — Pre-sales · Upsell',
     description:
       'Targeting map and MCP server covering 113,000+ buildings in French-speaking Switzerland (federal building register, Geneva heat index, LoRa coverage, owners and property managers), connected to Claude through business skills.',
     value: 'Qualifies prospects before the first call and surfaces expansion potential in existing accounts.',
@@ -395,18 +384,9 @@ const featuredProjects: ProjectItem[] = [
 
 const labProjects: ProjectItem[] = [
   {
-    id: 'resa-restranslate',
-    title: 'ResTranslate Résa',
-    subtitle: 'Online booking for restaurants',
-    description: 'Embeddable booking widget, commission-free, €80/month per restaurant.',
-    cta: { label: 'Book a demo', url: hubspotDemoUrl },
-    tags: ['SaaS', 'Booking'],
-    image: '/images/projects/resa-restranslate.webp',
-  },
-  {
     id: 'backyard-valderuz',
     title: 'Backyard Ultra Val-de-Ruz',
-    subtitle: 'Event website — Switzerland',
+    subtitle: '🏃 Event website — Switzerland',
     description: 'Registration for 150 runners, interactive course with GPX download, FR/DE/EN.',
     url: 'https://backyard-valderuz.ch',
     tags: ['Event', 'Multilingual'],
@@ -415,7 +395,7 @@ const labProjects: ProjectItem[] = [
   {
     id: 'atelier-architecte',
     title: "aAa — Atelier d'Architecture Associés",
-    subtitle: 'Architecture firm website',
+    subtitle: '📐 Architecture firm website',
     description: 'Projects, partners and approach of a firm specialised in renovation and energy retrofits.',
     url: 'https://atelier-architecte.fr/',
     tags: ['Website', 'Architecture'],
@@ -424,7 +404,7 @@ const labProjects: ProjectItem[] = [
   {
     id: 'generation-auto-passion',
     title: 'Génération Auto Passion',
-    subtitle: 'Premium car dealer website',
+    subtitle: '🚗 Premium car dealer website',
     description: 'Showcase with contact and trade-in estimate funnel.',
     tags: ['Website', 'Lead gen'],
     image: '/images/projects/generation-auto-passion.webp',
@@ -432,7 +412,7 @@ const labProjects: ProjectItem[] = [
   {
     id: 'breizh-car-clean',
     title: 'Breizh Car Clean',
-    subtitle: 'Local service website',
+    subtitle: '🧽 Local service website',
     description: 'Local SEO and contact funnel for a mobile car cleaning service.',
     url: 'https://breizh-car-clean.fr/',
     tags: ['Website', 'Local SEO'],
@@ -441,7 +421,7 @@ const labProjects: ProjectItem[] = [
   {
     id: 'ocr-menus',
     title: 'Semi-automatic OCR',
-    subtitle: 'Internal tool',
+    subtitle: '🔎 Internal tool',
     description: 'Extracts and adapts client menus for ResTranslate onboarding.',
     tags: ['OCR', 'Automation'],
     confidential: true,
@@ -449,7 +429,7 @@ const labProjects: ProjectItem[] = [
   {
     id: 'quittances-pennylane',
     title: 'Rent receipts & invoices',
-    subtitle: 'Internal tool',
+    subtitle: '🧾 Internal tool',
     description: 'Semi-automatic receipts and invoices, synced with Pennylane.',
     tags: ['Billing', 'Automation'],
     confidential: true,
@@ -457,7 +437,7 @@ const labProjects: ProjectItem[] = [
   {
     id: 'qgis-converter',
     title: 'QGIS converter',
-    subtitle: 'Internal tool',
+    subtitle: '🌍 Internal tool',
     description: 'Merges QGIS layers to show networks on a single map.',
     tags: ['GIS', 'Data'],
     confidential: true,
@@ -478,19 +458,19 @@ export const profileEN: LocalizedDataset = {
       'I sell technology to Swiss buyers every day: property managers, owners, contractors and technical teams. I know how decisions are made here and how long they take.',
     points: [
       {
-        title: 'Local presence',
+        title: '📍 Local presence',
         text: 'Based in the Lausanne region, running long sales cycles with customers across Vaud, Geneva and the rest of French-speaking Switzerland.',
       },
       {
-        title: 'Swiss B2B culture',
+        title: '🏔️ Swiss B2B culture',
         text: 'Consensus-driven decisions, reliability over promises, long-term relationships. I adapt the sales cycle accordingly.',
       },
       {
-        title: 'Real estate & energy',
+        title: '🏢 Real estate & energy',
         text: 'Hands-on knowledge of property management, building registers and energy regulation such as the Geneva heat index (IDC).',
       },
       {
-        title: 'Technology adoption',
+        title: '💡 Technology adoption',
         text: 'I help technology vendors explain what their product changes for a Swiss customer, in the customer’s terms.',
       },
     ],
@@ -499,24 +479,24 @@ export const profileEN: LocalizedDataset = {
   },
   about: {
     paragraphs: [
-      'I am a B2B sales executive who reads technical documentation. I started by founding and selling my own SaaS, then spent several years selling and delivering IoT projects before moving into energy and PropTech in Switzerland.',
-      'That path gives me a simple advantage: I can sit with an engineering team in the morning, a CFO in the afternoon, and make sure both conversations describe the same project.',
-      'I also build tools — AI agents with Hermes Agent and ClaudeClaw, data pipelines, small SaaS products — and I maintain the VPS infrastructure that keeps these services available. Mostly to make my own sales work faster and better informed.',
+      'I am a B2B sales executive who reads technical documentation. I started by founding and selling my own SaaS, then spent several years selling and delivering IoT projects before moving into energy and PropTech in Switzerland. 🏔️',
+      'That path gives me a simple advantage: I can sit with an engineering team in the morning, a CFO in the afternoon, and make sure both conversations describe the same project. 🤝',
+      'I also build tools — AI agents with Hermes Agent and ClaudeClaw, data pipelines, small SaaS products — and I maintain the VPS infrastructure that keeps these services available. Mostly to make my own sales work faster and better informed. 🤖',
     ],
     takeaways: [
-      'Sells complex technology solutions',
-      'Understands the technology he sells',
-      'Builds tools that improve sales performance',
+      '💼 Sells complex technology solutions',
+      '🧠 Understands the technology he sells',
+      '🛠️ Builds tools that improve sales performance',
     ],
   },
   contact: {
-    title: "Let's turn complex technology into business opportunities.",
-    lead: 'The best way to reach me is by email or LinkedIn. I reply personally.',
+    title: "Let's turn complex technology into business opportunities. 🚀",
+    lead: 'The best way to reach me is by email or LinkedIn. I reply personally. 👋',
     intents: [
-      { label: 'Strategic partnerships', subject: 'Strategic partnership' },
-      { label: 'Business development', subject: 'Business development' },
-      { label: 'Technology & innovation', subject: 'Technology & innovation' },
-      { label: 'Professional networking', subject: 'Networking' },
+      { label: '🤝 Strategic partnerships', subject: 'Strategic partnership' },
+      { label: '📈 Business development', subject: 'Business development' },
+      { label: '💡 Technology & innovation', subject: 'Technology & innovation' },
+      { label: '☕ Professional networking', subject: 'Networking' },
     ],
   },
 };

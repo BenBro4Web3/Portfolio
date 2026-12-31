@@ -14,14 +14,14 @@ const profile: ProfileLocalized = {
   ...profileBase,
   role: 'Senior Sales Executive.',
   roleAccent: 'Culture ingénieur.',
-  tagline: 'Transformer des technologies complexes en croissance mesurable.',
+  tagline: 'Transformer des technologies complexes en croissance mesurable. 📈',
   location: 'Basé à Lausanne, Suisse.',
   expertise: ['Vente grands comptes', 'Sales Engineering', 'SaaS', 'IoT', 'Énergie', 'IA'],
   mix: [
-    { label: 'Vente & développement commercial', weight: 50 },
-    { label: 'Sales Engineering', weight: 25 },
-    { label: 'Entrepreneuriat & produit', weight: 15 },
-    { label: 'IA & automatisation', weight: 10 },
+    { label: '🤝 Vente & développement commercial', weight: 50 },
+    { label: '🛠️ Sales Engineering', weight: 25 },
+    { label: '🚀 Entrepreneuriat & produit', weight: 15 },
+    { label: '🤖 IA & automatisation', weight: 10 },
   ],
 };
 
@@ -30,7 +30,7 @@ const performance: PerformanceData = {
     {
       id: 'sensors',
       kind: 'track',
-      label: 'Capteurs IoT déployés',
+      label: '📡 Capteurs IoT déployés',
       value: 200,
       suffix: '+',
       detail: 'LoRaWAN & Sigfox, projets multi-clients vendus et livrés',
@@ -39,7 +39,7 @@ const performance: PerformanceData = {
     {
       id: 'since',
       kind: 'track',
-      label: 'Vente de technologie B2B depuis',
+      label: '📅 Vente de technologie B2B depuis',
       value: 2020,
       year: true,
       detail: "D'abord fondateur, puis IoT, énergie et PropTech",
@@ -48,7 +48,7 @@ const performance: PerformanceData = {
     {
       id: 'markets',
       kind: 'track',
-      label: 'Marchés',
+      label: '🌍 Marchés',
       value: 2,
       detail: 'France · Suisse',
       published: true,
@@ -92,7 +92,7 @@ const performance: PerformanceData = {
     },
   ],
   cycle: ['Découverte', 'Démo / POC', 'Proposition', 'Négociation', 'Déploiement', 'Extension'],
-  markets: ['Énergie & bâtiment', 'PropTech', 'IoT / LoRaWAN', 'SaaS B2B', 'Secteur public', 'Restauration'],
+  markets: ['⚡ Énergie & bâtiment', '🏢 PropTech', '📡 IoT / LoRaWAN', '💻 SaaS B2B', '🏛️ Secteur public', '🍽️ Restauration'],
   buyers: [
     'Régies immobilières',
     'Propriétaires',
@@ -106,7 +106,7 @@ const performance: PerformanceData = {
 const experiences: Experience[] = [
   {
     id: 'technis',
-    company: 'Technis / E-NNO',
+    company: '⚡ Technis / E-NNO',
     role: 'Senior Sales Executive',
     period: 'Depuis 2026',
     location: 'Suisse romande',
@@ -129,7 +129,7 @@ const experiences: Experience[] = [
   },
   {
     id: 'heyliot',
-    company: 'Heyliot',
+    company: '📡 Heyliot',
     role: 'Chef de projet IoT & développement commercial (indépendant)',
     period: '2024 — 2026',
     summary: "Déploiements IoT multi-clients, de l'avant-vente à la mise en production.",
@@ -148,7 +148,7 @@ const experiences: Experience[] = [
   },
   {
     id: 'sensing-vision',
-    company: 'Sensing Vision',
+    company: '🛰️ Sensing Vision',
     role: 'Business Engineer IoT (CDI)',
     period: '2022 — 2024',
     summary: 'Développement commercial et technique sur le marché IoT B2B.',
@@ -165,7 +165,7 @@ const experiences: Experience[] = [
   },
   {
     id: 'restranslate',
-    company: 'ResTranslate',
+    company: '🍽️ ResTranslate',
     role: 'Fondateur',
     period: 'Depuis 2020',
     summary: "Création et commercialisation d'un SaaS B2B de menus digitaux multilingues pour la restauration.",
@@ -182,7 +182,7 @@ const experiences: Experience[] = [
   },
   {
     id: 'teaching',
-    company: 'Enseignement',
+    company: '🎓 Enseignement',
     role: 'Enseignant IoT & objets connectés',
     period: 'Ponctuel',
     summary: "Cours sur l'IoT et les réseaux LPWAN pour le Master Stratégie digitale de l'Université de Rennes 1.",
@@ -198,7 +198,7 @@ const experiences: Experience[] = [
 const pillars: Pillar[] = [
   {
     id: 'business',
-    title: 'Business & vente grands comptes',
+    title: '🤝 Business & vente grands comptes',
     lead: 'Vente B2B complexe, du premier contact au contrat signé.',
     items: [
       'Vente complexe B2B',
@@ -212,7 +212,7 @@ const pillars: Pillar[] = [
   },
   {
     id: 'engineering',
-    title: 'Sales Engineering',
+    title: '🛠️ Sales Engineering',
     lead: 'Parler aux ingénieurs et aux décideurs dans la même réunion.',
     items: [
       'Technical discovery',
@@ -226,7 +226,7 @@ const pillars: Pillar[] = [
   },
   {
     id: 'ai',
-    title: 'IA, data & automatisation',
+    title: '🤖 IA, data & automatisation',
     lead: 'Des outils qui rendent une équipe commerciale plus rapide et mieux informée.',
     items: [
       'Agents IA',
@@ -243,7 +243,7 @@ const pillars: Pillar[] = [
   },
   {
     id: 'product',
-    title: 'Entrepreneuriat & produit',
+    title: '🚀 Entrepreneuriat & produit',
     lead: 'Concevoir, pricer et vendre mes propres produits.',
     items: [
       'Création de produits SaaS',
@@ -259,7 +259,7 @@ const pillars: Pillar[] = [
 const caseStudies: CaseStudy[] = [
   {
     id: 'iot',
-    label: 'Vente de solutions IoT',
+    label: '📡 Vente de solutions IoT',
     title: 'Vendre une mesure fiable, pas des capteurs',
     sector: 'IoT · Collectivités · Industrie · Immobilier',
     context: 'Projets IoT multi-clients pour des collectivités, des sites industriels et de l’immobilier tertiaire.',
@@ -274,7 +274,7 @@ const caseStudies: CaseStudy[] = [
   },
   {
     id: 'energy',
-    label: 'Énergie & PropTech',
+    label: '⚡ Énergie & PropTech',
     title: 'La réglementation comme porte d’entrée',
     sector: 'Énergie · Bâtiment · Suisse romande',
     context:
@@ -290,7 +290,7 @@ const caseStudies: CaseStudy[] = [
   },
   {
     id: 'accounts',
-    label: 'Développement de comptes',
+    label: '🌱 Développement de comptes',
     title: 'Faire croître les comptes existants grâce à la donnée',
     sector: 'Énergie · IoT · Comptes clés',
     context: 'Des clients déjà équipés sur une partie de leur parc, avec d’autres bâtiments ou sites éligibles.',
@@ -304,7 +304,7 @@ const caseStudies: CaseStudy[] = [
   },
   {
     id: 'tenders',
-    label: "Appels d'offres",
+    label: "📑 Appels d'offres",
     title: 'De la réponse aux appels d’offres à l’outil dédié',
     sector: 'Commande publique · B2B',
     context: "Réponses aux appels d'offres publics pour des solutions IoT chez Sensing Vision.",
@@ -313,13 +313,13 @@ const caseStudies: CaseStudy[] = [
     strategy:
       'Qualifier tôt et ne répondre qu’aux appels d’offres gagnables ; réutiliser un contenu structuré d’une réponse à l’autre.',
     technical:
-      'A donné naissance à BidSight : détection automatique, scoring de pertinence et rédaction assistée par IA.',
-    results: ['Produit BidSight construit à partir de cette expérience des appels d’offres'],
+      'A donné naissance à un outil dédié : détection automatique, scoring de pertinence et rédaction assistée par IA.',
+    results: ['Outil construit à partir de cette expérience des appels d’offres'],
     learnings: 'Renoncer au mauvais appel d’offres est le premier gain de productivité.',
   },
   {
     id: 'saas',
-    label: 'Création de SaaS',
+    label: '🚀 Création de SaaS',
     title: 'Fonder, pricer et vendre un SaaS B2B',
     sector: 'Restauration · SaaS',
     context: 'ResTranslate : menus digitaux multilingues pour les restaurants qui accueillent une clientèle internationale.',
@@ -338,7 +338,7 @@ const featuredProjects: ProjectItem[] = [
   {
     id: 'restranslate',
     title: 'ResTranslate',
-    subtitle: 'SaaS B2B — Fondateur',
+    subtitle: '🍽️ SaaS B2B — Fondateur',
     description:
       'Menus digitaux traduits en 12 langues, diffusés par QR code, Google Business et réseaux sociaux. Complété par un module de réservation en ligne.',
     value: 'Aide les restaurants à vendre à une clientèle internationale sans réimprimer leurs cartes.',
@@ -348,20 +348,9 @@ const featuredProjects: ProjectItem[] = [
     image: '/images/projects/restranslate.webp',
   },
   {
-    id: 'bidsight',
-    title: 'BidSight',
-    subtitle: "IA appliquée aux appels d'offres",
-    description:
-      "Détection automatique des appels d'offres, scoring de pertinence et rédaction assistée par IA. Suivi complet : signaux, opportunités, soumissions.",
-    value: "Permet aux équipes commerciales de se concentrer sur les appels d'offres réellement gagnables.",
-    cta: { label: 'Réserver une démo', url: hubspotDemoUrl },
-    tags: ['IA', "Appels d'offres", 'SaaS'],
-    image: '/images/projects/bidsight.webp',
-  },
-  {
     id: 'biencible',
     title: 'Biencible',
-    subtitle: 'Intelligence commerciale immobilière',
+    subtitle: '🏠 Intelligence commerciale immobilière',
     description:
       'Agrège les nouveaux biens, les rapproche automatiquement des critères clients, avec veille concurrentielle et vue cartographique.',
     value: "L'agent appelle le bon client en premier, quelques minutes après la parution d'un bien.",
@@ -372,7 +361,7 @@ const featuredProjects: ProjectItem[] = [
   {
     id: 'sales-intelligence-mcp',
     title: 'Sales Intelligence - Real Estate MCP',
-    subtitle: 'MCP & automatisation — Avant-vente · Upsell',
+    subtitle: '🗺️ MCP & automatisation — Avant-vente · Upsell',
     description:
       'Carte de ciblage et serveur MCP couvrant plus de 113 000 bâtiments en Suisse romande (registre fédéral RegBL, IDC genevois, couverture LoRa, propriétaires et régies), branchés à Claude via des skills métier.',
     value: "Qualifie un prospect avant le premier appel et fait ressortir le potentiel d'extension chez les clients existants.",
@@ -384,18 +373,9 @@ const featuredProjects: ProjectItem[] = [
 
 const labProjects: ProjectItem[] = [
   {
-    id: 'resa-restranslate',
-    title: 'ResTranslate Résa',
-    subtitle: 'Réservation en ligne pour restaurants',
-    description: 'Widget de réservation intégrable, sans commission, 80 €/mois par restaurant.',
-    cta: { label: 'Réserver une démo', url: hubspotDemoUrl },
-    tags: ['SaaS', 'Réservation'],
-    image: '/images/projects/resa-restranslate.webp',
-  },
-  {
     id: 'backyard-valderuz',
     title: 'Backyard Ultra Val-de-Ruz',
-    subtitle: 'Site événementiel — Suisse',
+    subtitle: '🏃 Site événementiel — Suisse',
     description: 'Inscription de 150 coureurs, parcours interactif avec GPX, FR/DE/EN.',
     url: 'https://backyard-valderuz.ch',
     tags: ['Événement', 'Multilingue'],
@@ -404,7 +384,7 @@ const labProjects: ProjectItem[] = [
   {
     id: 'atelier-architecte',
     title: "aAa — Atelier d'Architecture Associés",
-    subtitle: "Site d'agence d'architecture",
+    subtitle: "📐 Site d'agence d'architecture",
     description: 'Projets, partenaires et approche d’une agence spécialisée en réhabilitation et rénovation énergétique.',
     url: 'https://atelier-architecte.fr/',
     tags: ['Site web', 'Architecture'],
@@ -413,7 +393,7 @@ const labProjects: ProjectItem[] = [
   {
     id: 'generation-auto-passion',
     title: 'Génération Auto Passion',
-    subtitle: 'Site de négociant automobile premium',
+    subtitle: '🚗 Site de négociant automobile premium',
     description: 'Vitrine avec parcours de contact et estimation de reprise.',
     tags: ['Site web', 'Lead gen'],
     image: '/images/projects/generation-auto-passion.webp',
@@ -421,7 +401,7 @@ const labProjects: ProjectItem[] = [
   {
     id: 'breizh-car-clean',
     title: 'Breizh Car Clean',
-    subtitle: 'Site de service local',
+    subtitle: '🧽 Site de service local',
     description: 'SEO local et parcours de contact pour un service de nettoyage auto à domicile.',
     url: 'https://breizh-car-clean.fr/',
     tags: ['Site web', 'SEO local'],
@@ -430,7 +410,7 @@ const labProjects: ProjectItem[] = [
   {
     id: 'ocr-menus',
     title: 'OCR semi-automatique',
-    subtitle: 'Outil interne',
+    subtitle: '🔎 Outil interne',
     description: 'Extraction et adaptation des menus clients pour l’onboarding ResTranslate.',
     tags: ['OCR', 'Automatisation'],
     confidential: true,
@@ -438,7 +418,7 @@ const labProjects: ProjectItem[] = [
   {
     id: 'quittances-pennylane',
     title: 'Quittances & factures',
-    subtitle: 'Outil interne',
+    subtitle: '🧾 Outil interne',
     description: 'Quittances et factures semi-automatiques, synchronisées avec Pennylane.',
     tags: ['Facturation', 'Automatisation'],
     confidential: true,
@@ -446,7 +426,7 @@ const labProjects: ProjectItem[] = [
   {
     id: 'qgis-converter',
     title: 'Convertisseur QGIS',
-    subtitle: 'Outil interne',
+    subtitle: '🌍 Outil interne',
     description: 'Fusion de calques QGIS pour visualiser des réseaux sur une seule carte.',
     tags: ['SIG', 'Data'],
     confidential: true,
@@ -467,19 +447,19 @@ export const profileFR: LocalizedDataset = {
       'Je vends de la technologie à des clients suisses au quotidien : régies, propriétaires, chauffagistes et équipes techniques. Je sais comment les décisions se prennent ici, et à quel rythme.',
     points: [
       {
-        title: 'Présence locale',
+        title: '📍 Présence locale',
         text: 'Basé dans la région lausannoise, je mène des cycles de vente longs avec des clients du canton de Vaud, de Genève et du reste de la Suisse romande.',
       },
       {
-        title: 'Culture B2B suisse',
+        title: '🏔️ Culture B2B suisse',
         text: 'Décisions consensuelles, fiabilité plutôt que promesses, relations dans la durée. J’adapte le cycle de vente en conséquence.',
       },
       {
-        title: 'Immobilier & énergie',
+        title: '🏢 Immobilier & énergie',
         text: 'Connaissance concrète de la gérance immobilière, des registres des bâtiments et de la réglementation énergétique comme l’IDC genevois.',
       },
       {
-        title: 'Adoption technologique',
+        title: '💡 Adoption technologique',
         text: 'J’aide les éditeurs à expliquer ce que leur produit change pour un client suisse, dans les termes du client.',
       },
     ],
@@ -488,24 +468,24 @@ export const profileFR: LocalizedDataset = {
   },
   about: {
     paragraphs: [
-      "Je suis un commercial B2B qui lit la documentation technique. J'ai commencé par fonder et vendre mon propre SaaS, puis j'ai passé plusieurs années à vendre et livrer des projets IoT avant de rejoindre l'énergie et la PropTech en Suisse.",
-      "Ce parcours me donne un avantage simple : je peux travailler le matin avec une équipe d'ingénieurs, l'après-midi avec un directeur financier, et m'assurer que les deux conversations décrivent le même projet.",
-      'Je construis aussi des outils — agents IA avec Hermes Agent et ClaudeClaw, pipelines de données, petits SaaS — et je maintiens l’infrastructure VPS qui rend ces services disponibles. Surtout pour rendre mon propre travail commercial plus rapide et mieux informé.',
+      "Je suis un commercial B2B qui lit la documentation technique. J'ai commencé par fonder et vendre mon propre SaaS, puis j'ai passé plusieurs années à vendre et livrer des projets IoT avant de rejoindre l'énergie et la PropTech en Suisse. 🏔️",
+      "Ce parcours me donne un avantage simple : je peux travailler le matin avec une équipe d'ingénieurs, l'après-midi avec un directeur financier, et m'assurer que les deux conversations décrivent le même projet. 🤝",
+      'Je construis aussi des outils — agents IA avec Hermes Agent et ClaudeClaw, pipelines de données, petits SaaS — et je maintiens l’infrastructure VPS qui rend ces services disponibles. Surtout pour rendre mon propre travail commercial plus rapide et mieux informé. 🤖',
     ],
     takeaways: [
-      'Vend des solutions technologiques complexes',
-      'Comprend la technologie qu’il vend',
-      'Construit des outils qui améliorent la performance commerciale',
+      '💼 Vend des solutions technologiques complexes',
+      '🧠 Comprend la technologie qu’il vend',
+      '🛠️ Construit des outils qui améliorent la performance commerciale',
     ],
   },
   contact: {
-    title: 'Transformons des technologies complexes en opportunités business.',
-    lead: 'Le plus simple est de m’écrire par email ou sur LinkedIn. Je réponds personnellement.',
+    title: 'Transformons des technologies complexes en opportunités business. 🚀',
+    lead: 'Le plus simple est de m’écrire par email ou sur LinkedIn. Je réponds personnellement. 👋',
     intents: [
-      { label: 'Partenariats stratégiques', subject: 'Partenariat stratégique' },
-      { label: 'Développement commercial', subject: 'Développement commercial' },
-      { label: 'Technologie & innovation', subject: 'Technologie & innovation' },
-      { label: 'Networking professionnel', subject: 'Networking' },
+      { label: '🤝 Partenariats stratégiques', subject: 'Partenariat stratégique' },
+      { label: '📈 Développement commercial', subject: 'Développement commercial' },
+      { label: '💡 Technologie & innovation', subject: 'Technologie & innovation' },
+      { label: '☕ Networking professionnel', subject: 'Networking' },
     ],
   },
 };
